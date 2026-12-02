@@ -1,0 +1,17 @@
+
+product_id,product_name,category,brand,price,rating,reviews,processor,ram,storage
+101,HP Pavilion 14,Laptop,HP,62990,4.3,245,Intel i5,16GB,512GB SSD
+102,Lenovo IdeaPad Slim 5,Laptop,Lenovo,67990,4.5,389,AMD Ryzen 7,16GB,512GB SSD
+103,ASUS Vivobook 15,Laptop,ASUS,54990,4.1,198,Intel i5,16GB,512GB SSD
+104,Dell Inspiron 14,Laptop,Dell,71990,4.4,310,Intel i7,16GB,1TB SSD
+105,MacBook Air M2,Laptop,Apple,79990,4.8,560,Apple M2,8GB,256GB SSD
+106,Logitech MX Keys,Keyboard,Logitech,9995,4.7,1200,Wireless,NA,NA
+107,Logitech K380,Keyboard,Logitech,2995,4.5,850,Bluetooth,NA,NA
+108,Mechanical Keyboard K8,Keyboard,Keychron,8499,4.6,460,Mechanical,NA,NA
+109,Dell KB216,Keyboard,Dell,699,4.2,300,Wired,NA,NA
+110,HP Wireless Keyboard,Keyboard,HP,1299,4.0,180,Wireless,NA,NA
+111,Logitech G502 Mouse,Mouse,Logitech,4499,4.7,2100,Wireless,NA,NA
+112,HP Wired Mouse,Mouse,HP,499,4.1,400,Wired,NA,NA
+113,Logitech M331 Mouse,Mouse,Logitech,1299,4.5,890,Wireless,NA,NA
+114,Samsung 27 Monitor,Monitor,Samsung,15999,4.6,650,IPS,NA,27 inch
+115,Dell 24 Monitor,Monitor,Dell,11999,4.4,510,IPS,NA,24 inch

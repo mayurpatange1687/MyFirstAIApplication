@@ -1,0 +1,7 @@
+gradio
+pandas
+plotly
+openai
+python-dotenv
+pg8000
+SQLAlchemy
