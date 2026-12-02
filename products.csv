@@ -15,3 +15,6 @@ product_id,product_name,category,brand,price,rating,reviews,processor,ram,storag
 113,Logitech M331 Mouse,Mouse,Logitech,1299,4.5,890,Wireless,NA,NA
 114,Samsung 27 Monitor,Monitor,Samsung,15999,4.6,650,IPS,NA,27 inch
 115,Dell 24 Monitor,Monitor,Dell,11999,4.4,510,IPS,NA,24 inch
+116,New Logitech M331 Mouse,Mouse,Logitech,1111,4.7,100,Wireless,NA,NA
+117,New Samsung 27 Monitor,Monitor,Samsung,22222,4.7,200,IPS,NA,27 inch
+118,New Dell 24 Monitor,Monitor,Dell,33333,4.7,300,IPS,NA,24 inch
